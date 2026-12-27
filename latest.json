@@ -1,11 +1,11 @@
 {
-  "version": "0.4.0",
-  "notes": "Primeira versão com atualização pelo próprio Dito.\nTamanhos do Granola, Ajustes em abas com Salvar e Cancelar, transcrição em aba e modelos por tarefa.",
-  "pub_date": "2026-12-27T21:17:49Z",
+  "version": "0.4.1",
+  "notes": "Primeira atualização entregue pelo próprio Dito: serve para confirmar que o atualizador funciona neste computador.\nNada muda nas telas em relação à 0.4.0.",
+  "pub_date": "2026-12-27T21:21:28Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRalUrK3ZLenhDSjhyMDc1L1dZSmpiRUxYQTl2NUxoSWo0ZmFpTEdqVmtsei9LamdHd1Z5MXkwMWFvc3ROc25XN0cyTjRlbmtoSGlOcUY0RThHY25WTjk0RnUrNDhDOHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA2MjE3CWZpbGU6RGl0b18wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKT3Mzczd5aEIwbmR4RXRuekpMV0EwRllpVkE3K2xYdzBYMHd6d0tUTElYUmpCYVJpVFhTaTZscm5xV1JDQ1lBYnpvQ1BxNnVWWXh0VkNUMCs2aVdSQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/izaque-otaviano/dito-atualizacoes/main/windows/Dito_0.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRalUrK3ZLenhDSjlUcndrOG9OcGdLVWcwc1JjckZPbnIramxlRUdHTXdTK2FDUDJBTXpPUmpKYnVCVHpKTDNSaEFEa2xSQnR3YVd6ZFRucUcrQ3RIUEgxMWVINkpDK3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA2NDYwCWZpbGU6RGl0b18wLjQuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjEKUkk4MVpXUmI3R1A3UlovRnFaeTFtVXFaRkJBNWpZOFZ0SDhwUFAzdmJFTEIvODd6NElsVkxJa2ZFV1djTFZJOHVLd1JHM3FMZ0hoeHJaQU5JQ1h3Q3c9PQo=",
+      "url": "https://raw.githubusercontent.com/izaque-otaviano/dito-atualizacoes/main/windows/Dito_0.4.1_x64-setup.exe"
     }
   }
 }
