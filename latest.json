@@ -1,11 +1,11 @@
 {
-  "version": "0.4.1",
-  "notes": "Primeira atualização entregue pelo próprio Dito: serve para confirmar que o atualizador funciona neste computador.\nNada muda nas telas em relação à 0.4.0.",
-  "pub_date": "2026-12-27T21:21:28Z",
+  "version": "0.5.0",
+  "notes": "Duas IAs novas em Ajustes, Suas IAs: Groq (transcreve com o Whisper e escreve notas e respostas) e Grok, da xAI (escreve notas e respostas).\nPróxima reunião em destaque com o pulso da marca, no lugar da faixa lateral.\nBarra lateral corrigida em janelas pequenas; o cadeado de trancar voltou a aparecer.",
+  "pub_date": "2026-12-28T04:32:46Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRalUrK3ZLenhDSjlUcndrOG9OcGdLVWcwc1JjckZPbnIramxlRUdHTXdTK2FDUDJBTXpPUmpKYnVCVHpKTDNSaEFEa2xSQnR3YVd6ZFRucUcrQ3RIUEgxMWVINkpDK3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA2NDYwCWZpbGU6RGl0b18wLjQuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjEKUkk4MVpXUmI3R1A3UlovRnFaeTFtVXFaRkJBNWpZOFZ0SDhwUFAzdmJFTEIvODd6NElsVkxJa2ZFV1djTFZJOHVLd1JHM3FMZ0hoeHJaQU5JQ1h3Q3c9PQo=",
-      "url": "https://raw.githubusercontent.com/izaque-otaviano/dito-atualizacoes/main/windows/Dito_0.4.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRalUrK3ZLenhDSjRmRDZuT3B6WjlFWUlsT0ZSdDRxWG13QkRwQlA0clpocnlJQXJxV2pGa01xYW5FM3lGUG11c1U2VktNN2tqWUVLZUNkMTlaZVcxS3hmOGIvZjZrVHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDMyMzUwCWZpbGU6RGl0b18wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKYk1Jbm9aYURQNFhXcngxRFlZeVZsVFFidytqY21FVDdLTXpTWkN5aElrNFBYVUR5b2JQSlFJVkFCVGZ6Y2pHTDNvUGRxbzQ0ZElaNll6K2JnZVFBRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/izaque-otaviano/dito-atualizacoes/main/windows/Dito_0.5.0_x64-setup.exe"
     }
   }
 }
