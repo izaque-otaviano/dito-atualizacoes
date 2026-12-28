@@ -1,11 +1,11 @@
 {
-  "version": "0.5.0",
-  "notes": "Duas IAs novas em Ajustes, Suas IAs: Groq (transcreve com o Whisper e escreve notas e respostas) e Grok, da xAI (escreve notas e respostas).\nPróxima reunião em destaque com o pulso da marca, no lugar da faixa lateral.\nBarra lateral corrigida em janelas pequenas; o cadeado de trancar voltou a aparecer.",
-  "pub_date": "2026-12-28T04:32:46Z",
+  "version": "0.6.0",
+  "notes": "Telas novas: barra do alto com a conta, gravar, buscar e o tema; barra lateral fixa; Ajustes numa janela própria.\nModo escuro, no ícone de tema no alto da janela.\nTelas de “Começar” e o cartão “Configuração” na barra lateral, com o que falta configurar.\nNotas mais completas com a Groq; o Gemini responde mais rápido nas notas.\nO lembrete de avisar os participantes fica até o aviso ser dado, e a reunião registra quando foi.\nAlerta do plano gratuito do Gemini, que pode usar o que é enviado para melhorar os produtos do Google.\nO áudio das reuniões passa a ser apagado depois de 90 dias; a transcrição e as notas ficam. Dá para mudar em Ajustes › Privacidade.\nCorreção: conectar outro computador à sincronização não perde mais as preferências dele.",
+  "pub_date": "2026-12-28T16:33:22Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRalUrK3ZLenhDSjRmRDZuT3B6WjlFWUlsT0ZSdDRxWG13QkRwQlA0clpocnlJQXJxV2pGa01xYW5FM3lGUG11c1U2VktNN2tqWUVLZUNkMTlaZVcxS3hmOGIvZjZrVHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDMyMzUwCWZpbGU6RGl0b18wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKYk1Jbm9aYURQNFhXcngxRFlZeVZsVFFidytqY21FVDdLTXpTWkN5aElrNFBYVUR5b2JQSlFJVkFCVGZ6Y2pHTDNvUGRxbzQ0ZElaNll6K2JnZVFBRHc9PQo=",
-      "url": "https://raw.githubusercontent.com/izaque-otaviano/dito-atualizacoes/main/windows/Dito_0.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRalUrK3ZLenhDSjNRYVlvZ2UrZTRYbWVLWWdnZXhrWXc4MEJnM0t5RFRUS2FwbjZPMHptMGoxUG5wWXNnZk9jcWVIb3JxbDU5QTVZb0Jya2JFQmFxcUcxS1pkUXZTcUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc1NTkxCWZpbGU6RGl0b18wLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjAKc0ZReU00d0VoazNLYldrNW93bzBNQVI0dzd0S0dxbWp2NVJCVklOcVk5aVNveFdSUGMvSjBxWjlLUVMvRWxCOTNvYTI3UGZYTXdxTnI3QmtmdDJ0Q1E9PQo=",
+      "url": "https://raw.githubusercontent.com/izaque-otaviano/dito-atualizacoes/main/windows/Dito_0.6.0_x64-setup.exe"
     }
   }
 }
